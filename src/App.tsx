@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { HashRouter, Routes, Route, Navigate } from "react-router-dom";
 import { Dashboard } from "./pages/Dashboard";
 import { AnalyzeMedia } from "./pages/AnalyzeMedia";
 import { ForensicAnalysisReport } from "./pages/ForensicAnalysisReport";
@@ -8,7 +8,7 @@ import { Verification, Provenance, Reports } from "./pages/StubPages";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Navigate to="/dashboard" replace />} />
         <Route path="/dashboard" element={<Dashboard />} />
@@ -20,8 +20,9 @@ function App() {
         <Route path="/provenance" element={<Provenance />} />
         <Route path="/reports" element={<Reports />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
 export default App;
+
