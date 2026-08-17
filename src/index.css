@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-inter antialiased;
+  }
+}
+
+@layer components {
+  /* Typography classes */
+  .display-lg {
+    @apply font-lato font-bold text-[48px] leading-[56px] tracking-[-0.02em];
+  }
+  .display-lg-mobile {
+    @apply font-lato font-bold text-[32px] leading-[40px] tracking-[-0.02em];
+  }
+  .headline-lg {
+    @apply font-lato font-semibold text-[32px] leading-[40px] tracking-[-0.01em];
+  }
+  .headline-lg-mobile {
+    @apply font-lato font-semibold text-[24px] leading-[32px] tracking-[-0.01em];
+  }
+  .headline-md {
+    @apply font-lato font-semibold text-[24px] leading-[32px];
+  }
+  .headline-sm {
+    @apply font-lato font-semibold text-[20px] leading-[28px];
+  }
+  .body-lg {
+    @apply font-inter font-normal text-[18px] leading-[28px];
+  }
+  .body-md {
+    @apply font-inter font-normal text-[16px] leading-[24px];
+  }
+  .body-sm {
+    @apply font-inter font-normal text-[14px] leading-[20px];
+  }
+  .label-md {
+    @apply font-inter font-semibold text-[12px] leading-[16px] tracking-[0.05em] uppercase;
+  }
+  .code-md {
+    @apply font-mono font-normal text-[14px] leading-[20px];
+  }
+}
+
+/* Page transition animation */
+@keyframes page-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-page-in {
+  animation: page-slide-in 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
